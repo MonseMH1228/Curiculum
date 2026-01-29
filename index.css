@@ -50,7 +50,10 @@ nav i{
     margin-left: 250px;
     padding: 8px;
 }
-
+#info-personal li{
+    list-style: none;
+    margin-bottom: 5px;
+}
 
 main{
     padding: 0px;
@@ -72,6 +75,9 @@ main{
     display: flex;
     justify-content: space-between;
 }
+.cardedu i{
+    color: #333;
+}
 
 .margen{
     margin: 20px;
@@ -80,10 +86,14 @@ main{
     margin-left: 13%;
     margin-right: 40%;
 }
+#habilidades{
+    margin-bottom: 0%;
+    background-color: #f4f4f4;    
+}
 .tecnicas li{
     margin-bottom: 8px;
     list-style: none;
-    background-color: #ccc;
+    background-color: #f0c89d;
     border-radius: 10px;
     padding: 10px;
     padding-right: 150px;
@@ -93,7 +103,7 @@ main{
 .personales li{
     margin-bottom: 8px;
     list-style: none;
-    background-color: #ccc;
+    background-color: #f0c89d;
     border-radius: 10px;
     padding: 10px;
     padding-right: 150px;
@@ -101,5 +111,46 @@ main{
 }
 
 #idiomas{
-    background-color: #f4f4f4;    
+    margin: 0%;    
+}
+img.banderas{
+    width: 30px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+#intereses{
+    background-color: #f0c89d;
+    margin-top: 0%;    
+}
+#experiencia{
+    margin-top: 0%;
+    background-color: #f4f4f4;
+}
+
+.cardexp {
+    display: flex;
+    padding: 16px;
+    justify-content: space-between;
+}
+.cardsEXP div {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    flex: 1;
+    margin-right: 20px;
+}
+
+.cardexp h3 {
+    background-color: #f0c89d;
+    padding: 15px;
+    text-align: center;
+}
+
+.cardexp p {
+    padding: 15px;
+    margin-left: 10px;
 }
